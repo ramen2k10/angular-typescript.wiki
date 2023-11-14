@@ -13,12 +13,10 @@
 * In header component added navigation logic based on `Event Binding` and `ngIf`
 * Handling event code added in `header.component` type script class.
 * `@Output()` decorator is used for passing the event data to parent component [App-Module] and sub-subsequent child component
-`  
- <li><a href="#" (click)="selectFestivalOption('seasonal')">Sesonal</a></li>
 
-  @Output() category = new EventEmitter<string>();
+`Sample Code`
 
-  onSelect(festivalCategory: string){
-    this.category.emit(festivalCategory);
-  }`
-
+### **App Component**
+* In header component added navigation logic based on `Event Binding` and `ngIf`
+* Handling event code added in `header.component` type script class.
+* `@Output()` decorator is used for passing the event data to parent component [App-Module] and sub-subsequent child component
