@@ -8,6 +8,6 @@
 * run the project - ng serve
 
 ## Project Description:
-`Header Component`
-
+`**Header Component**`
+In header component added navigation logic based on `Event Binding` and `ngIf`
 
