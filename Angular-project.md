@@ -5,7 +5,12 @@
 * update the CSS style - Open 'angular.json' -> add the line -  "node_modules/bootstrap/dist/css/bootstrap.min.css"
 * run the project - ng serve
 
-### Project Description:
+## Project Description:
+
+
+***
+
+
 Project contains components -
 * Header
 * Festivals (Parent component)
